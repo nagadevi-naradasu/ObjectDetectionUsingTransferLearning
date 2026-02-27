@@ -1,0 +1,7 @@
+ultralytics
+fastapi
+uvicorn
+python-multipart
+mlflow
+opencv-python-headless
+pyyaml

@@ -1,0 +1,25 @@
+version: '1.0'
+name: Custom Object Detection Automation
+
+steps:
+  - name: "Install Dependencies"
+    command: "pip install -r requirements.txt"
+
+  - name: "Prepare Dataset"
+    command: "python prepare_data.py"
+    
+  - name: "Train Model"
+    command: "python train.py"
+    
+  - name: "Evaluate Model"
+    command: "python evaluate.py"
+
+  - name: "Stop & Remove Existing Container"
+    command: "docker stop object_detection_container || true && docker rm object_detection_container || true"
+
+  - name: "Build Docker Image"
+    command: "docker build -t custom-object-detection-api ."
+    
+  - name: "Run API Server"
+    command: "docker run -d -p 8000:8000 --name object_detection_container custom-object-detection-api"
+

@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
+.venv
+.pytest_cache/
+
+# Data and Logs
+datasets/
+dataset/
+mlruns/
+# runs/detect/      <-- We keep 'runs' because it contains our graphs and trained weights for submission
+
+# System
+.DS_Store
+Thumbs.db

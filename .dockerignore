@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
+.venv
+dataset/
+mlruns/
+.git/
+.gitignore
+.dockerignore
+Dockerfile
+# runs/  <-- Removed this to allow copying weights
+# *.pt   <-- Removed this to allow copying best.pt
